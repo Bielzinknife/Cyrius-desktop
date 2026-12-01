@@ -429,11 +429,11 @@ class _DesktopHomePageState extends State<DesktopHomePage>
                     ),
                     children: [
                       TextSpan(
-                        text: 'C',
+                        text: 'CY',
                         style: TextStyle(color: Color(0xFFA48AD4)),
                       ),
                       TextSpan(
-                        text: 'YRIUS',
+                        text: 'RIUS',
                         style: TextStyle(color: Colors.white),
                       ),
                     ],
